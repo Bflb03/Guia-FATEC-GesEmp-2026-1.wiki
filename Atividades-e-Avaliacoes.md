@@ -32,3 +32,5 @@ Dentro de cada disciplina no AVA, você deve acessar a aba **“Participantes”
 No menu de participantes, você pode utilizar os filtros para selecionar o seu **Polo EAD** específico (ex: Osasco).
 
 A lista exibirá os nomes e fotos dos colegas que estão vinculados à mesma unidade física que você, facilitando a organização para o **Projeto Integrador**.
+
+[[CLIQUE AQUI PARA IR AOS DETALHES SOBRE O PROJETO INTEGRADOR|https://github.com/Bflb03/Guia-FATEC-GesEmp-2026-1/wiki/Projeto-Integrador]]
