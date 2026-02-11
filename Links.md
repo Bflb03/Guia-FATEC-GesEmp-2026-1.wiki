@@ -1,4 +1,4 @@
-# 🔗 Links e Comunicação Extraoficial
+# 🔗 Links e Comunicação
 
 - [[Manual do Aluno| https://sites.google.com/view/manualdoaluno/]]
 
