@@ -5,11 +5,11 @@ O mediador é o seu contato para dúvidas acadêmicas, como **matéria, notas, p
 
 ## Ticket no Portal Acadêmico (técnico/sistema)
 Problemas como **erro de login, falha na plataforma, instabilidade, travamentos, erro de envio, vídeo que não carrega por falha do AVA** devem ser tratados via **Ticket**.
- https://eadfatec.cps.sp.gov.br/?page_id=33392
+ [[CLIQUE PARA ABRIR TICKET AQUI|https://eadfatec.cps.sp.gov.br/?page_id=33392]]
 
 ## WhatsApp 
 Espaço de ajuda mútua entre alunos, mas **não é canal oficial não substitui AVA e não garante registro formal de solicitações**.
-https://chat.whatsapp.com/KNJjBGEoJ7H9USvToXPuGY
+[[CLIQUE E ENTRE NA COMUNIDADE DO WHATSAPP|https://chat.whatsapp.com/KNJjBGEoJ7H9USvToXPuGY]]
 ---
 
 # 📩 Como falar com o mediador (passo a passo)
