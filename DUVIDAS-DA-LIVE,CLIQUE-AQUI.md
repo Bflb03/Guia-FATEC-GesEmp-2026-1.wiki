@@ -31,6 +31,8 @@
 **Pergunta:** Quem valida as horas? O que significa **O.P**?  
 **Resposta:** *OP:Orientador do Polo, e ele que valida suas AACC. Antes de realizar, sempre conversei com seu OP para orientações.*
 
+REALIZEM APENAS DURANTE A VIGÊNCIA DO SEMESTRE!!!
+
 ---
 
 ## AVA (Plataforma / Conteúdos)
@@ -55,6 +57,7 @@
 **Pergunta:** Nas disciplinas, para a prova P1 estudamos até qual unidade?  
 **Resposta:** *Pelas datas já informadas até então e pelo cronograma divulgado, o conteúdo pode ser das Unidades 1 até a 4, e na P2 de 5 até 8. Em caso de dúvidas, procurar pelo mediador (ensino a procurar por ele [[NESTE LINK|https://github.com/Bflb03/Guia-FATEC-GesEmp-2026-1/wiki/Canais-e-Mediador]]*
 
+Mais informações de prova, [[CLIQUE AQUI|https://github.com/Bflb03/Guia-FATEC-GesEmp-2026-1/wiki/Provas-e-Datas]]
 ---
 
 ## Estágio
@@ -67,8 +70,20 @@
 
 ---
 
+## Pode iniciar os conteúdos?
+**Resposta:** sim, já podem ler os conteúdos. Crie. Cronograma de estudos também.
+
+---
+
 ## Intercâmbio
 
 ### Foi falado algo sobre intercâmbio na live?
 **Pergunta:** Foi falado alguma coisa sobre intercâmbio na live?  
 **Resposta:** *Não foi comentado. Busque orientações com seu OP*
+
+---
+
+## APROVEITAMENTO E PROFICIÊNCIA
+
+*Solicite o aproveitamento de matérias através do SIGA.
+Verifique a proficiência com o OP de sua unidade.
