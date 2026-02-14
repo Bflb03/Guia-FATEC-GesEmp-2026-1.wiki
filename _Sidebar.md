@@ -24,5 +24,9 @@
 - [[Cursos Online Gratuitos|Cursos Online Gratuitos]]
 
 ---
+## Conheça o criador
+- [[Sobre o criador|Sobre o criador]]
+
+---
 ## Aviso importante
 - Encerramento dos e-mails @etec/@fatec (28/02/2026)
