@@ -33,7 +33,8 @@ ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO
 
 ---
 
-### [[Conheça o criador|Conheça o criador]]
+### [[Sobre o criador|Sobre o criador]]
+---
 
 # ATENÇÃO
 
