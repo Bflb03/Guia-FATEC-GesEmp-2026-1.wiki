@@ -1,5 +1,7 @@
 # 📚 Gestão Empresarial EAD (FATEC 2026-1)
 
+Espaço criado para tirar dúvidas,compartilhar materiais e avisos.
+
 ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO GRUPO DO WHATSAPP  
 (Em atualização sempre que houver dúvidas frequentes novas)
 
@@ -7,19 +9,6 @@ ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO
 
 ## 🎥 Dúvidas da Live
 ➡️ **[[DUVIDAS DA LIVE,CLIQUE AQUI|DUVIDAS DA LIVE,CLIQUE AQUI]]**
-
----
-
-## 🚀 Atalhos rápidos
-| O que você quer resolver agora | Vai direto aqui |
-|---|---|
-| Entrar / primeiro acesso / sistema | [[Acesso e Sistema|Acesso-e-Sistema]] |
-| Onde tirar dúvidas e falar com mediador | [[Canais e Mediador|Canais-e-Mediador]] |
-| Como estudar no EAD (rotina e dinâmica) | [[Dinâmica de Estudos|Dinamica-de-Estudos]] |
-| Onde ficam as aulas gravadas | [[Videoaulas|Videoaulas]] |
-| Entender atividades e avaliações | [[Atividades e Avaliações|Atividades-e-Avaliacoes]] |
-| Ver provas e datas | [[Provas e Datas|Provas-e-Datas]] |
-| Links importantes | [[Links|Links]] |
 
 ---
 
