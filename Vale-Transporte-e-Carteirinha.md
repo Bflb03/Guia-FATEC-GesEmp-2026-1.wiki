@@ -12,8 +12,6 @@
 
 ---
 
-## 2) Estágio Obrigatório
+## 2) Carteirinha
 
-- Quem **trabalha na área** pode solicitar **equivalência**, mas **somente no 6º semestre**.
-- Quem **não quer fazer**, a recomendação é **abrir MEI**.
-- **Consulte seu orientador** para confirmar regras, prazos e documentação.
+Elas serão entregues no dia da P1, mas vocês podem ir até seu polo a partir de março e solicitar, pois provavelmente já estará pronta.
