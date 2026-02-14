@@ -1,6 +1,6 @@
 # Sobre o criador
 
-Eu sou o Barros - ou Lopesin - um **ex-aluno da Fatec Osasco e ex-funcionário do CPS** que decidiu **voltar a estudar na FATEC**. Voltei e já temho uma missão bem clara: deixar o caminho menos caótico pra quem tá no EAD, porque ninguém merece caçar informação importante no meio de fórum e WhatsApp.
+Eu sou o Barros - ou Lopesin - um **ex-aluno da Fatec Osasco e ex-funcionário do CPS** que decidiu **voltar a estudar na FATEC**. Voltei e já tenho uma missão bem clara: deixar o caminho menos caótico pra quem tá no EAD, porque ninguém merece caçar informação importante no meio de fórum e WhatsApp.
 
 Minha trajetória mistura **comunicação + tecnologia + gestão pública**. Sou **publicitário**, formado em **Marketing**, especialização em **Direção de Arte** e já trabalhei com **produção de conteúdo**, **mídias sociais**, **sites**, **foto e vídeo** e organização de comunicação em ambientes de alta demanda.
 
