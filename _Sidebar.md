@@ -1,27 +1,26 @@
 ## Comece aqui
 - [[PÁGINA INICIAL|PAGINA-INICIAL]]
-- [[DUVIDAS FREQUENTES|DUVIDAS-FREQUENTES]]
+- [[DUVIDAS MAIS FREQUENTES,CLIQUE AQUI|DUVIDAS DA LIVE,CLIQUE AQUI]]
 - [[Avisos|Avisos]]
 
-## Acesso e suporte
+## Começando do zero
 - [[Acesso e Sistema|Acesso-e-Sistema]]
 - [[Canais e Mediador|Canais-e-Mediador]]
-
-## Estudos no EAD
 - [[Dinâmica de Estudos|Dinamica-de-Estudos]]
 - [[Videoaulas|Videoaulas]]
-- [[Material de Apoio|Material de Apoio]]
+- [[Vale Transporte e Carteirinha|Vale Transporte e Carteirinha]]
 
-## Atividades e avaliações
+## Rotina e entregas
 - [[Atividades e Avaliações|Atividades-e-Avaliacoes]]
 - [[Provas e Datas|Provas-e-Datas]]
+- [[Material de Apoio|Material de Apoio]]
 
 ## Obrigatórios do curso
 - [[AACC|AACC]]
 - [[Projeto Integrador (PI)|Projeto-Integrador]]
+- [[Estágio|Estágio]]
 
-## Links e extras
-- [[Links|Links]]
+## Extras
 - [[Cursos Online Gratuitos|Cursos Online Gratuitos]]
 
 ---
