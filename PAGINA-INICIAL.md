@@ -27,6 +27,7 @@ ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO
 ### 3) Regras e itens obrigatórios
 - [[AACC|AACC]]
 - [[Projeto Integrador (PI)|Projeto-Integrador]]
+- [[Estágio|Estágio]
 
 ### 4) Extras que ajudam
 - [[Cursos Online Gratuitos|Cursos Online Gratuitos]]
