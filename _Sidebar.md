@@ -1,6 +1,6 @@
 ## Comece aqui
-- [[Página Inicial|PAGINA-INICIAL]]
-- [[DUVIDAS FREQUENTES,CLIQUE AQUI|DUVIDAS FREQUENTES,CLIQUE AQUI]]
+- [[PÁGINA INICIAL|PAGINA-INICIAL]]
+- [[DUVIDAS FREQUENTES|DUVIDAS-FREQUENTES]]
 - [[Avisos|Avisos]]
 
 ## Acesso e suporte
@@ -23,3 +23,7 @@
 ## Links e extras
 - [[Links|Links]]
 - [[Cursos Online Gratuitos|Cursos Online Gratuitos]]
+
+---
+## Aviso importante
+- Encerramento dos e-mails @etec/@fatec (28/02/2026)
