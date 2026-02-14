@@ -1,6 +1,6 @@
-# FAQ — Perguntas da Live
+# FAQ
 
-> Coletado a partir das dúvidas enviadas no grupo após a live.
+> Coletado a partir das dúvidas enviadas no grupo após a live a ao ir no pólo.
 
 ---
 
