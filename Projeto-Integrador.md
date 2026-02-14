@@ -1,7 +1,7 @@
 # 🛠️ Projeto Integrador (PI): Dinâmica e Exceção de Trabalho Individual
 
 ## Regra geral (trabalho em grupo)
-O PI é concebido para ser realizado em equipe, incentivando a colaboração e a troca de experiências entre os alunos do polo.
+O PI é concebido para ser realizado em equipe, incentivando a colaboração e a troca de experiências entre os alunos do polo. A escolha está a cargo do Orientador do Polo
 
 ## A exceção por falta de colaboração
 Caso você esteja em um grupo onde os outros integrantes não colaborem ou “sumam”, você tem a prerrogativa de seguir com o projeto sozinho. Isso garante que você não seja prejudicado nem fique sem nota por conta da inércia de terceiros.
