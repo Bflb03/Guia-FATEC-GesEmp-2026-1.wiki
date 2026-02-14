@@ -18,6 +18,7 @@ ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO
 2. [[Canais e Mediador|Canais-e-Mediador]]
 3. [[Dinâmica de Estudos|Dinamica-de-Estudos]]
 4. [[Videoaulas|Videoaulas]]
+5. [[Vale Transporte e Carteirinha|Vale Transporte e Carteirinha]]
 
 ### 2) Rotina de estudos e entregas
 - [[Atividades e Avaliações|Atividades-e-Avaliacoes]]
