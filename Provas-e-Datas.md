@@ -15,7 +15,7 @@ As provas presenciais ocorrem obrigatoriamente no seu polo e o calendário deve 
 - **P2:** **13/06** — **9h às 12h30**
 - **Substitutiva P2:** **15/06** — **19h às 22h40**
 - **Prova Final (apenas para quem não atingiu a nota mínima):** **20/06** — **9h às 12h30**
-
+**Atenção para alterações de datas devido feriados locais, então, consulte seu Polo**
 
 # ADICIONE O CALENDÁRIO EM SUA AGENDA DO GOOGLE
 [[CLIQUE PARA ADICIONAR|https://calendar.google.com/calendar/u/0?cid=ZjFlYjg4Mjg5NGNjNmRhNzY2NDBjNmFhYmYwMmJjYWU1YjUzMzI0NjI5ZDUwMzU0ODMwNzk3Mjg3NjcxMzQzNkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t]]
