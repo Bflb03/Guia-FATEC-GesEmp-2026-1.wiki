@@ -18,3 +18,5 @@ Espaço de ajuda mútua entre alunos, mas **não é canal oficial não substitui
 2. Acesse **Participantes**: clique no menu lateral ou aba de participantes.  
 3. Filtre a busca: selecione a sua **Turma Online** e, no campo de **Papel**, escolha **Mediador Online**.  
 4. Envie mensagem: clique no nome do mediador (ex: **Irineu Aguiar** ou **André Luiz Herzer**) e use a função de mensagem direta do sistema.
+
+PARA ENCONTRAR ALUNOS DO SEU POLO, SEGUE A MESMA ORIENTAÇÃO, SÓ NÃO PRECISA SELECIONAR O FILTRO "MEDIADOR ONLINE". O FILTRO PADRÃO JA COLOCA ALUNOS DAQUELA MATERIA EM GEMP DA SUA UNIDADE.
