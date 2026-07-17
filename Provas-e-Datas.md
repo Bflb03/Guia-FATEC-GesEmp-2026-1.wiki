@@ -1,8 +1,8 @@
-# 📅 Provas e Datas (2026-1)
+# 📅 Provas e Datas (2026-2)
 
 ## Live e atividades
-- **12/02:** Live Inaugural com orientações de uso do AVA
-- **Atividades da Unidade 1:** começam **07/03 às 00h00** e terminam **13/03 às 23h59**
+- **Em atualização:** Em atualização
+- **Atividades da Unidade 1:** começam **xx/xx às 00h00** e terminam **xx/xx às 23h59**
 
 ## Provas presenciais
 As provas presenciais ocorrem obrigatoriamente no seu polo e o calendário deve ser consultado no site/canais oficiais.
@@ -10,11 +10,11 @@ As provas presenciais ocorrem obrigatoriamente no seu polo e o calendário deve 
 **As provas são de múltipla escolha entregues em um caderno de questões, estilo vestibular.**
 
 ### Calendário
-- **P1:** **11/04** — **9h às 12h30**
-- **Substitutiva P1:** **13/04** — **19h às 22h40**
-- **P2:** **13/06** — **9h às 12h30**
-- **Substitutiva P2:** **15/06** — **19h às 22h40**
-- **Prova Final (apenas para quem não atingiu a nota mínima):** **20/06** — **9h às 12h30**
+- **P1:** *xx/xx** — **xh às xxhxx**
+- **Substitutiva P1:** **xx/xx** — **xxh às xxhxx**
+- **P2:** **xx/xx** — **xh às xxhxx**
+- **Substitutiva P2:** **xx/xx** — **xxh às xxhx**
+- **Prova Final (apenas para quem não atingiu a nota mínima):** **xx/xx** — **xh às xxhxx**
 **Atenção para alterações de datas devido feriados locais, então, consulte seu Polo
 
 # ADICIONE O CALENDÁRIO EM SUA AGENDA DO GOOGLE
