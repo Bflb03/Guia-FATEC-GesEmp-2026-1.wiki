@@ -1,7 +1,7 @@
  # Grupos por Polo (FATEC)
 
 A comunidade possui grupos individuais por Polo/FATEC.
-[[ENTRE NO GRUPO DE AVISOS|(https://chat.whatsapp.com/KNJjBGEoJ7H9USvToXPuGY)]]
+[[ENTRE NO GRUPO DE AVISOS|https://chat.whatsapp.com/KNJjBGEoJ7H9USvToXPuGY]]
 
 Entre no grupo da sua unidade.
 
