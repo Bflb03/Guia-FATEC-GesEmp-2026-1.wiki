@@ -2,6 +2,7 @@
 
 ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO GRUPO DO WHATSAPP  
 (Em atualização sempre que houver dúvidas frequentes novas)
+[[ENTRE NO GRUPO DE AVISOS|https://chat.whatsapp.com/KNJjBGEoJ7H9USvToXPuGY]]
 
 
 ---
