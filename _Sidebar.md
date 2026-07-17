@@ -29,4 +29,5 @@
 
 ---
 ## Aviso importante
-- Encerramento dos e-mails @etec/@fatec (28/02/2026)
+- REMATRICULA ATÉ 19/07
+- O MOODLE SERÁ REABERTO DIA 03/08
