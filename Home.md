@@ -1,4 +1,4 @@
-# 📚 Gestão Empresarial EAD (FATEC 2026-1)
+# 📚 Gestão Empresarial EAD
 
 ESTÁ COM DÚVIDAS? REUNI AQUI AS PRINCIPAIS DÚVIDAS QUE MANDARAM NO FORUM E NO GRUPO DO WHATSAPP  
 (Em atualização sempre que houver dúvidas frequentes novas)
